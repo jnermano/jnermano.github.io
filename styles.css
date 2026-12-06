@@ -687,6 +687,9 @@ fieldset.conditional[hidden] { display: none; }
 .honeypot { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .form-success { padding: 28px; border-radius: var(--radius); background: var(--ok-soft); border: 1px solid color-mix(in srgb, var(--ok) 40%, transparent); }
 .form-success h3 { font-size: 22px; margin-bottom: 8px; }
+.email-fallbacks { display: contents; }
+.email-fallbacks[hidden] { display: none; }
+#success-booking[hidden] { display: none; }
 .form-success pre { white-space: pre-wrap; font: 13.5px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; padding: 16px; border-radius: var(--radius-sm); background: var(--surface); border: 1px solid var(--line); max-height: 320px; overflow: auto; }
 
 .contact-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(300px, 0.6fr); gap: 32px; align-items: start; }

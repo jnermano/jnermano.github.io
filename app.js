@@ -464,6 +464,13 @@ function initContactForm() {
     $("#summary-output", success).textContent = summary;
     const sentNote = $("#success-mode", success);
     if (sentNote) sentNote.textContent = mode === "endpoint" ? T.sentEndpoint : T.sentEmail;
+    const fallbacks = $(".email-fallbacks", success);
+    if (fallbacks) fallbacks.hidden = mode === "endpoint";
+    const successBooking = $("#success-booking", success);
+    if (successBooking) {
+      if (mode === "endpoint" && CONFIG.bookingUrl) { successBooking.href = CONFIG.bookingUrl; successBooking.hidden = false; }
+      else successBooking.hidden = true;
+    }
     success.scrollIntoView({ block: "start", behavior: prefersReducedMotion ? "auto" : "smooth" });
     const copyButton = $("#copy-summary", success);
     copyButton?.addEventListener("click", async () => {
