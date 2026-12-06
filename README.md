@@ -1,45 +1,72 @@
-# Portfolio - Ermano Nicolas Joseph
+# jnermano.com — Vitrine B2B
 
-Portfolio bilingue publié avec GitHub Pages:
+Site statique bilingue-prêt (français d'abord) d'Ermano Nicolas Joseph, architecte de solutions et DSI à temps partagé pour les PME du Grand Montréal et du Québec. Publié avec GitHub Pages.
 
-https://jnermano.github.io/
+- Production visée : https://jnermano.com/ (domaine canonique)
+- Hébergement actuel : https://jnermano.github.io/ (redirigé vers jnermano.com une fois le DNS configuré)
 
 ## Architecture
 
-Le site est volontairement statique:
+Aucune compilation, aucune dépendance locale, aucun service tiers chargé par le site (pas de CDN, pas de police externe, pas de témoin de suivi).
 
-- `index.html`: contenu et structure;
-- `styles.css`: mise en page responsive;
-- `app.js`: langue, navigation et animations;
-- `img/`: portrait et preuves visuelles des projets.
+```
+index.html              Accueil
+services/index.html     Services et offre B2B (onglets, FAQ)
+subventions/index.html  Financement et subventions (simulateur d'admissibilité)
+realisations/index.html Réalisations (filtres, fiches détaillées)
+a-propos/index.html     À propos et gouvernance (ligne du temps, certifications)
+contact/index.html      Contact et cadrage (formulaire conditionnel)
+confidentialite/index.html  Politique de confidentialité (Loi 25)
+404.html                Page introuvable
+styles.css              Design system (clair/sombre, responsive)
+app.js                  Interactions : menu, thème, compteurs, onglets, filtres, simulateur, formulaire
+img/icons.svg           Sprite d'icônes (dérivées de Lucide, licence ISC)
+sitemap.xml, robots.txt
+```
 
-Aucune compilation ni dépendance locale n'est nécessaire.
+L'en-tête et le pied de page sont identiques dans chaque page : modifier `index.html`, puis reporter le bloc dans les autres pages.
 
 ## Développement local
-
-Le fichier `index.html` peut être ouvert directement. Pour tester avec un serveur local:
 
 ```bash
 python3 -m http.server 8080
 ```
 
-Puis ouvrir:
+Puis ouvrir http://127.0.0.1:8080/. Un serveur est nécessaire (les liens absolus `/…` et le sprite `img/icons.svg` ne fonctionnent pas en `file://`).
 
-```text
-http://127.0.0.1:8080/
-```
+## Configuration (app.js, objet CONFIG)
 
-## Mise à jour
+| Clé | Rôle | Valeur actuelle |
+| --- | --- | --- |
+| `contactEmail` | Destinataire des demandes de cadrage | courriel personnel |
+| `formEndpoint` | Service de formulaires sans serveur (Formspree, Basin, Web3Forms…). Vide = le formulaire ouvre le client courriel avec un résumé structuré. | vide |
+| `bookingUrl` | Lien de prise de rendez-vous (Google Calendar « Planification de rendez-vous », Calendly). Vide = bouton masqué. | vide |
+| `essorDeadline` | Date limite du volet 1B d'ESSOR, affichée en compte à rebours | 2027-03-31 |
 
-Les textes français et anglais utilisent les attributs `data-fr` et `data-en`.
+Si un service de formulaires est branché, l'indiquer dans la section 4 de la politique de confidentialité.
 
-Pour ajouter un projet:
+## Mise en production de jnermano.com (à faire une fois)
 
-1. ajouter les images sous `img/projects/`;
-2. dupliquer un bloc `article` dans la section `#work`;
-3. renseigner les deux langues;
-4. vérifier le rendu mobile et desktop.
+Le domaine est enregistré chez IONOS (expire en mars 2027). Aucun enregistrement DNS n'existe encore.
+
+1. Chez IONOS, créer les enregistrements :
+   - `A` `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   - `AAAA` `@` → `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
+   - `CNAME` `www` → `jnermano.github.io`
+2. Attendre la propagation (`dig +short jnermano.com A` doit retourner les quatre adresses).
+3. Ajouter le fichier `CNAME` à la racine du dépôt contenant une seule ligne : `jnermano.com`, puis pousser. GitHub Pages redirige alors automatiquement `jnermano.github.io` vers `jnermano.com` (301).
+4. Dans GitHub → Settings → Pages : vérifier le domaine personnalisé, cocher « Enforce HTTPS » une fois le certificat émis (quelques minutes à une heure).
+5. Vérifier `https://jnermano.com/`, `https://www.jnermano.com/` et la redirection depuis `https://jnermano.github.io/`.
+6. Mettre à jour le lien du profil LinkedIn et la signature courriel.
+
+Les balises `canonical`, `og:url` et le `sitemap.xml` pointent déjà vers `https://jnermano.com/`.
+
+## Feuille de route
+
+- **Phase 1 (en ligne)** : socle B2B en français, six pages, formulaire de cadrage, politique Loi 25, simulateur d'admissibilité.
+- **Phase 2** : version anglaise sous `/en/` avec `hreflang`, études de cas chiffrées des premiers mandats, service de formulaires et prise de rendez-vous branchés.
+- **Phase 3** : identité de firme, espace ressources (gouvernance TI, repreneuriat), portfolio de démonstrateurs.
 
 ## Confidentialité
 
-Le site ne contient aucun formulaire, outil de suivi, pixel publicitaire ou script d'analytique. Les boutons de contact ouvrent un courriel prérempli dans Gmail Web, avec un lien `mailto:` comme secours HTML.
+Aucun témoin, aucun script d'analytique, aucune police ou bibliothèque externe. Le seul stockage local est la préférence de thème (`enj-theme`). Le simulateur calcule tout dans le navigateur. Voir `/confidentialite/`.

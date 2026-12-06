@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="fr-CA">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact et cadrage | Planifier une rencontre de cadrage de 30 minutes — Ermano Nicolas Joseph, Montréal</title>
+    <meta name="description" content="Formulaire court de qualification, puis rencontre de cadrage de 30 minutes : goulot opérationnel prioritaire, données sensibles (Loi 25) et admissibilité probable à ESSOR ou Circuit Numérique, avant toute dépense. Sans engagement, sans acompte.">
+    <link rel="canonical" href="https://jnermano.com/contact/">
+    <meta name="theme-color" content="#0b1a36">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_CA">
+    <meta property="og:site_name" content="Ermano Nicolas Joseph — Architecte de solutions">
+    <meta property="og:title" content="Planifier un cadrage de 30 minutes">
+    <meta property="og:description" content="Trois minutes de formulaire, trente minutes d'appel, une recommandation écrite. Sans engagement.">
+    <meta property="og:url" content="https://jnermano.com/contact/">
+    <meta property="og:image" content="https://jnermano.com/img/social-preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/img/profile.jpg">
+    <link rel="stylesheet" href="/styles.css">
+    <script>(function(){try{var t=localStorage.getItem("enj-theme");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.setAttribute("data-theme","dark");}catch(e){}})();</script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Aller au contenu</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label="Ermano Nicolas Joseph — Accueil">
+          <span class="brand-mark" aria-hidden="true">ENJ</span>
+          <span class="brand-text">
+            <span class="brand-name">Ermano Nicolas Joseph</span>
+            <span class="brand-tagline">Architecte de solutions · DSI à temps partagé</span>
+          </span>
+        </a>
+        <button class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Ouvrir le menu">
+          <svg class="icon icon-menu" aria-hidden="true"><use href="/img/icons.svg#menu"/></svg>
+          <svg class="icon icon-x" aria-hidden="true"><use href="/img/icons.svg#x"/></svg>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+          <a href="/">Accueil</a>
+          <a href="/services/">Services</a>
+          <a href="/subventions/">Subventions</a>
+          <a href="/realisations/">Réalisations</a>
+          <a href="/a-propos/">À propos</a>
+          <a href="/contact/">Contact</a>
+          <div class="nav-cta"><a class="button button-primary button-block" href="/contact/">Planifier un cadrage de 30 min</a></div>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-button theme-toggle" type="button" aria-label="Passer au mode sombre">
+            <svg class="icon icon-moon" aria-hidden="true"><use href="/img/icons.svg#moon"/></svg>
+            <svg class="icon icon-sun" aria-hidden="true"><use href="/img/icons.svg#sun"/></svg>
+          </button>
+          <a class="button button-primary button-small" href="/contact/">Planifier un cadrage</a>
+        </div>
+      </div>
+    </header>
+    <main id="main-content">
+      <section class="page-head">
+        <div class="container">
+          <p class="eyebrow">Contact et cadrage</p>
+          <h1>Trois minutes de formulaire, trente minutes d'appel, une recommandation écrite.</h1>
+          <p class="lead">Le formulaire sert à préparer la rencontre, pas à vous vendre quelque chose. Il identifie votre goulot prioritaire, la présence de données sensibles et votre admissibilité probable à une subvention, avant d'engager la moindre dépense.</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="protocol-title">
+        <div class="container">
+          <h2 id="protocol-title" class="visually-hidden">Déroulement</h2>
+          <div class="steps steps-3 reveal">
+            <article class="step"><h3>Vous remplissez le formulaire</h3><p>Trois minutes. Seules les informations nécessaires à préparer l'appel sont demandées.</p></article>
+            <article class="step"><h3>Rencontre de cadrage de 30 min</h3><p>En visioconférence ou en personne dans le Grand Montréal, sous deux jours ouvrables après votre demande.</p></article>
+            <article class="step"><h3>Recommandation écrite</h3><p>Prochaine étape suggérée, programme de financement pertinent et ordre des démarches. Que vous poursuiviez ou non.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" aria-labelledby="form-title">
+        <div class="container contact-grid">
+          <div>
+            <div class="section-heading reveal" style="margin-bottom:28px">
+              <p class="eyebrow">Formulaire de cadrage</p>
+              <h2 id="form-title">Dites-moi qui vous êtes; le formulaire s'adapte.</h2>
+            </div>
+
+            <div class="form-success" id="form-success" hidden>
+              <h3>Merci, votre demande est prête.</h3>
+              <p id="success-mode"></p>
+              <pre id="summary-output"></pre>
+              <div class="form-actions">
+                <button class="button button-secondary" type="button" id="copy-summary"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#copy"/></svg>Copier le résumé</button>
+                <a class="button button-ghost" id="gmail-fallback" href="#" target="_blank" rel="noopener noreferrer">Ouvrir dans Gmail</a>
+                <a class="text-link" id="mailto-fallback" href="mailto:jnermano86@gmail.com">Ou envoyer par courriel</a>
+              </div>
+            </div>
+
+            <form class="form-card reveal" id="cadrage-form" method="post" action="#" novalidate>
+              <div class="form-grid">
+                <div class="field full">
+                  <fieldset style="border:0;padding:0;margin:0">
+                    <legend>Vous êtes… <span aria-hidden="true">*</span></legend>
+                    <div class="profile-select" style="margin-top:10px">
+                      <label class="profile-option">
+                        <input type="radio" name="profile" value="dirigeant" checked>
+                        <strong>Dirigeant ou dirigeante de PME</strong>
+                        <span>Je cherche un diagnostic ou une mise en œuvre pour mon entreprise.</span>
+                      </label>
+                      <label class="profile-option">
+                        <input type="radio" name="profile" value="prescripteur">
+                        <strong>Cabinet ou partenaire prescripteur</strong>
+                        <span>Comptable, firme de subventions ou consultant : je réfère un client ou propose un partenariat.</span>
+                      </label>
+                      <label class="profile-option">
+                        <input type="radio" name="profile" value="dsi">
+                        <strong>Organisation cherchant un architecte ou DSI à temps partagé</strong>
+                        <span>Je cherche une direction TI ou une architecture de solutions récurrente.</span>
+                      </label>
+                    </div>
+                  </fieldset>
+                </div>
+
+                <div class="field">
+                  <label for="name">Votre nom <span aria-hidden="true">*</span></label>
+                  <input type="text" id="name" name="name" autocomplete="name" required>
+                </div>
+                <div class="field">
+                  <label for="email">Courriel professionnel <span aria-hidden="true">*</span></label>
+                  <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+                <div class="field full">
+                  <label for="organisation">Entreprise ou organisation <span aria-hidden="true">*</span></label>
+                  <input type="text" id="organisation" name="organisation" autocomplete="organization" required>
+                </div>
+
+                <!-- Dirigeant -->
+                <fieldset class="conditional" data-profile="dirigeant">
+                  <div class="field">
+                    <label for="size">Taille de l'entreprise</label>
+                    <select id="size" name="taille">
+                      <option value="">Choisir…</option>
+                      <option value="1-9">1 à 9 employés</option>
+                      <option value="10-49">10 à 49 employés</option>
+                      <option value="50-200">50 à 200 employés</option>
+                      <option value="201-250">201 à 250 employés</option>
+                      <option value="250+">Plus de 250 employés</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="revenue">Chiffre d'affaires annuel supérieur à 2,5 M$?</label>
+                    <select id="revenue" name="chiffre_affaires">
+                      <option value="">Choisir…</option>
+                      <option value="oui">Oui</option>
+                      <option value="non">Non</option>
+                      <option value="ne-sais-pas">Je ne sais pas</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="region">Région</label>
+                    <select id="region" name="region">
+                      <option value="">Choisir…</option>
+                      <option value="montreal">Agglomération de Montréal</option>
+                      <option value="grand-montreal">Grand Montréal (Laval, Rive-Sud, Rive-Nord)</option>
+                      <option value="quebec">Ailleurs au Québec</option>
+                      <option value="hors">Hors Québec</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="sector">Secteur d'activité</label>
+                    <select id="sector" name="secteur">
+                      <option value="">Choisir…</option>
+                      <option value="commerce">Commerce de détail ou de gros</option>
+                      <option value="construction">Construction</option>
+                      <option value="manufacturier">Manufacturier</option>
+                      <option value="services">Services professionnels, scientifiques ou techniques</option>
+                      <option value="autre">Autre</option>
+                    </select>
+                  </div>
+                  <div class="field full">
+                    <label for="bottleneck">Goulot opérationnel prioritaire <span aria-hidden="true">*</span></label>
+                    <select id="bottleneck" name="goulot" required>
+                      <option value="">Choisir…</option>
+                      <option value="excel">Processus manuels : Excel, courriels, ressaisies</option>
+                      <option value="systemes">Systèmes qui ne communiquent pas (ERP, CRM, comptabilité, site web)</option>
+                      <option value="donnees">Données dispersées, rapports trop lents, pas de tableau de bord</option>
+                      <option value="loi25">Conformité à la Loi 25 et sécurité des renseignements personnels</option>
+                      <option value="ia">Cas d'usage d'IA à encadrer</option>
+                      <option value="application">Application web ou mobile à concevoir</option>
+                      <option value="autre">Autre ou je ne sais pas encore</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="sensitive">Traitez-vous des renseignements personnels sensibles?</label>
+                    <select id="sensitive" name="donnees_sensibles">
+                      <option value="">Choisir…</option>
+                      <option value="oui">Oui (clients, employés, santé, finances)</option>
+                      <option value="non">Non ou très peu</option>
+                      <option value="incertain">Je ne suis pas certain</option>
+                    </select>
+                    <span class="hint">Oriente le volet Loi 25 du diagnostic.</span>
+                  </div>
+                  <div class="field">
+                    <label for="programme">Programme de financement visé</label>
+                    <select id="programme" name="programme">
+                      <option value="ne-sais-pas">Je ne sais pas encore</option>
+                      <option value="essor">ESSOR (volets 1B/1C)</option>
+                      <option value="circuit">Circuit Numérique (PME MTL)</option>
+                      <option value="autre">Autre programme</option>
+                      <option value="aucun">Aucun, mandat direct</option>
+                    </select>
+                  </div>
+                  <div class="field full">
+                    <label for="urgency">Horizon</label>
+                    <select id="urgency" name="horizon">
+                      <option value="">Choisir…</option>
+                      <option value="mois">Démarrer ce mois-ci</option>
+                      <option value="trimestre">Ce trimestre</option>
+                      <option value="exploration">J'explore, sans échéance ferme</option>
+                    </select>
+                  </div>
+                </fieldset>
+
+                <!-- Prescripteur -->
+                <fieldset class="conditional" data-profile="prescripteur" hidden>
+                  <div class="field">
+                    <label for="firm-type">Type d'organisation</label>
+                    <select id="firm-type" name="type_cabinet">
+                      <option value="">Choisir…</option>
+                      <option value="comptable">Cabinet comptable</option>
+                      <option value="subventions">Firme de subventions</option>
+                      <option value="consultant">Consultant ou firme-conseil</option>
+                      <option value="association">Association, chambre de commerce ou organisme de développement</option>
+                      <option value="autre">Autre</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="referral-type">Nature de la démarche</label>
+                    <select id="referral-type" name="nature_demarche">
+                      <option value="">Choisir…</option>
+                      <option value="referer">Référer un client PME</option>
+                      <option value="partenariat">Explorer un partenariat prescripteur</option>
+                      <option value="cofinancement">Monter un dossier ESSOR ou Circuit Numérique ensemble</option>
+                    </select>
+                  </div>
+                  <div class="field full">
+                    <label for="client-profile">Profil du client ou du besoin (sans renseignement personnel)</label>
+                    <input type="text" id="client-profile" name="profil_client" placeholder="Ex. : manufacturier de 40 employés, ERP et comptabilité non reliés">
+                  </div>
+                </fieldset>
+
+                <!-- DSI -->
+                <fieldset class="conditional" data-profile="dsi" hidden>
+                  <div class="field">
+                    <label for="org-size">Taille de l'organisation</label>
+                    <select id="org-size" name="taille_organisation">
+                      <option value="">Choisir…</option>
+                      <option value="1-9">1 à 9 personnes</option>
+                      <option value="10-49">10 à 49 personnes</option>
+                      <option value="50-200">50 à 200 personnes</option>
+                      <option value="200+">Plus de 200 personnes</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="dsi-need">Besoin principal</label>
+                    <select id="dsi-need" name="besoin_dsi">
+                      <option value="">Choisir…</option>
+                      <option value="banque-heures">Banque d'heures mensuelle de direction TI</option>
+                      <option value="architecture">Mandat d'architecture ponctuel</option>
+                      <option value="gouvernance">Comité TI, gouvernance et conformité</option>
+                      <option value="fournisseurs">Encadrement des fournisseurs et appels d'offres</option>
+                    </select>
+                  </div>
+                  <div class="field full">
+                    <label for="dsi-context">Contexte en une phrase</label>
+                    <input type="text" id="dsi-context" name="contexte_dsi" placeholder="Ex. : croissance rapide, plusieurs fournisseurs, aucune vision d'ensemble des systèmes">
+                  </div>
+                </fieldset>
+
+                <div class="field full">
+                  <label for="message">Précisions utiles (facultatif)</label>
+                  <textarea id="message" name="message" placeholder="Systèmes en place, contraintes, échéance, ce que vous attendez de la rencontre…"></textarea>
+                </div>
+
+                <div class="honeypot" aria-hidden="true">
+                  <label for="website">Ne pas remplir</label>
+                  <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                </div>
+
+                <div class="field full">
+                  <label class="consent">
+                    <input type="checkbox" name="consent" required>
+                    <span>J'accepte que ces renseignements soient utilisés uniquement pour préparer et tenir la rencontre de cadrage, conformément à la <a href="/confidentialite/">politique de confidentialité</a>. Aucun renseignement n'est partagé ni utilisé à des fins de prospection. <span aria-hidden="true">*</span></span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-actions" style="margin-top:22px">
+                <button class="button button-primary" type="submit"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#calendar"/></svg>Demander un cadrage de 30 min</button>
+                <span class="muted" style="font-size:13.5px">Champs marqués d'un astérisque obligatoires. Réponse sous deux jours ouvrables.</span>
+              </div>
+              <p class="form-status" id="form-status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <aside class="contact-side reveal">
+            <div class="card booking-block">
+              <h3>Réserver directement un créneau</h3>
+              <p>Vous préférez choisir une plage tout de suite? Réservez un cadrage de 30 minutes dans le calendrier.</p>
+              <a class="button button-secondary button-block" id="booking-link" href="#" target="_blank" rel="noopener noreferrer" style="margin-top:14px"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#calendar"/></svg>Voir les disponibilités</a>
+            </div>
+            <div class="card">
+              <h3>Joindre directement</h3>
+              <p>Pour une question rapide ou une mise en relation.</p>
+              <div class="contact-links">
+                <a class="button button-ghost" href="mailto:jnermano86@gmail.com"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#mail"/></svg>Écrire un courriel</a>
+                <a class="button button-ghost" href="https://www.linkedin.com/in/jnermano/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#linkedin"/></svg>LinkedIn</a>
+              </div>
+              <p class="muted" style="margin-top:14px;font-size:13.5px">Montréal, Québec. Rencontres en personne dans le Grand Montréal, en visioconférence partout au Québec.</p>
+            </div>
+            <div class="callout callout-info">
+              <svg class="icon" aria-hidden="true"><use href="/img/icons.svg#shield"/></svg>
+              <p><strong>Minimisation des données.</strong> Ce formulaire ne collecte que ce qui sert à préparer la rencontre. Aucun numéro de téléphone n'est requis; aucune donnée n'est transmise à un outil de prospection.</p>
+            </div>
+            <div class="callout">
+              <svg class="icon" aria-hidden="true"><use href="/img/icons.svg#alert"/></svg>
+              <p><strong>Vous visez ESSOR?</strong> Ne signez rien et ne versez aucun acompte avant le dépôt de votre demande dans ClicSÉQUR Entreprises. On en parle à l'appel.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <strong>Ermano Nicolas Joseph</strong>
+            <p>Architecte de solutions et DSI à temps partagé. Intégration de systèmes, données, automatisation et IA encadrée pour les PME du Grand Montréal et du Québec.</p>
+          </div>
+          <div>
+            <h3>Navigation</h3>
+            <ul>
+              <li><a href="/services/">Services et offre B2B</a></li>
+              <li><a href="/subventions/">Financement et subventions</a></li>
+              <li><a href="/realisations/">Réalisations</a></li>
+              <li><a href="/a-propos/">À propos et gouvernance</a></li>
+              <li><a href="/contact/">Contact et cadrage</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Programmes</h3>
+            <ul>
+              <li><a href="/subventions/#essor">ESSOR volets 1B et 1C</a></li>
+              <li><a href="/subventions/#circuit">Circuit Numérique PME MTL</a></li>
+              <li><a href="/subventions/#simulateur">Simulateur d'admissibilité</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Joindre</h3>
+            <ul>
+              <li><a href="mailto:jnermano86@gmail.com"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#mail"/></svg>jnermano86@gmail.com</a></li>
+              <li><a href="https://www.linkedin.com/in/jnermano/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#linkedin"/></svg>LinkedIn</a></li>
+              <li><a href="https://github.com/jnermano" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#github"/></svg>GitHub</a></li>
+              <li><span><svg class="icon" aria-hidden="true" style="vertical-align:-3px;margin-right:8px"><use href="/img/icons.svg#map-pin"/></svg>Montréal, Québec</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© <span data-year>2026</span> Ermano Nicolas Joseph. Site statique, sans témoin de suivi ni publicité.</span>
+          <span><a href="/confidentialite/">Politique de confidentialité (Loi 25)</a></span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>
