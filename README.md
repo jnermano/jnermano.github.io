@@ -1,6 +1,6 @@
 # jnermano.com — Vitrine B2B
 
-Site statique bilingue-prêt (français d'abord) d'Ermano Nicolas Joseph, architecte de solutions et DSI à temps partagé pour les PME du Grand Montréal et du Québec. Publié avec GitHub Pages.
+Site statique bilingue (français par défaut, anglais sous `/en/`) d'Ermano Nicolas Joseph, architecte de solutions et DSI à temps partagé pour les PME du Grand Montréal et du Québec. Publié avec GitHub Pages.
 
 - Production visée : https://jnermano.com/ (domaine canonique)
 - Hébergement actuel : https://jnermano.github.io/ (redirigé vers jnermano.com une fois le DNS configuré)
@@ -17,14 +17,22 @@ realisations/index.html Réalisations (filtres, fiches détaillées)
 a-propos/index.html     À propos et gouvernance (ligne du temps, certifications)
 contact/index.html      Contact et cadrage (formulaire conditionnel)
 confidentialite/index.html  Politique de confidentialité (Loi 25)
-404.html                Page introuvable
+en/…                    Version anglaise : /en/, /en/services/, /en/grants/, /en/case-studies/, /en/about/, /en/contact/, /en/privacy/
+404.html                Page introuvable (bilingue)
 styles.css              Design system (clair/sombre, responsive)
 app.js                  Interactions : menu, thème, compteurs, onglets, filtres, simulateur, formulaire
 img/icons.svg           Sprite d'icônes (dérivées de Lucide, licence ISC)
 sitemap.xml, robots.txt
 ```
 
-L'en-tête et le pied de page sont identiques dans chaque page : modifier `index.html`, puis reporter le bloc dans les autres pages.
+L'en-tête et le pied de page sont identiques dans chaque page d'une même langue : modifier `index.html` (FR) ou `en/index.html` (EN), puis reporter le bloc dans les autres pages de la langue.
+
+## Bilinguisme
+
+- Chaque page FR porte des balises `hreflang` vers son équivalente EN (et inversement, `x-default` = FR). Le `sitemap.xml` liste les deux langues.
+- Le bouton FR/EN de l'en-tête est recalculé par `app.js` (table `SLUGS`) pour pointer vers la page équivalente.
+- Les textes générés par JavaScript (simulateur, formulaire, compte à rebours, libellés d'accessibilité) sont dans le dictionnaire `T` de `app.js`, choisi selon `<html lang>`.
+- Les attributs `name`/`value` des formulaires et les `id` restent en français dans les deux langues : `app.js` en dépend.
 
 ## Développement local
 
@@ -64,7 +72,8 @@ Les balises `canonical`, `og:url` et le `sitemap.xml` pointent déjà vers `http
 ## Feuille de route
 
 - **Phase 1 (en ligne)** : socle B2B en français, six pages, formulaire de cadrage, politique Loi 25, simulateur d'admissibilité.
-- **Phase 2** : version anglaise sous `/en/` avec `hreflang`, études de cas chiffrées des premiers mandats, service de formulaires et prise de rendez-vous branchés.
+- **Phase 2 (en ligne)** : version anglaise sous `/en/` avec `hreflang`, sélecteur FR/EN, JS bilingue.
+- **Phase 2 (reste)** : brancher `formEndpoint` et `bookingUrl` dans `app.js` (comptes à créer par le propriétaire), publier les premières études de cas chiffrées avec l'accord des clients.
 - **Phase 3** : identité de firme, espace ressources (gouvernance TI, repreneuriat), portfolio de démonstrateurs.
 
 ## Confidentialité
