@@ -6,10 +6,10 @@ const CONFIG = {
   contactEmail: "jnermano86@gmail.com",
   // Point de terminaison d'un service de formulaires sans serveur (ex. Formspree : https://formspree.io/f/xxxxxxx).
   // Laisser vide pour le mode courriel (Gmail / mailto) avec résumé structuré.
-  formEndpoint: "",
+  formEndpoint: "https://formspree.io/f/xwlbkanl",
   // Lien de prise de rendez-vous (ex. Google Calendar « Planification de rendez-vous », Calendly).
   // Laisser vide pour masquer le bouton de réservation directe.
-  bookingUrl: "",
+  bookingUrl: "https://calendar.app.google/ZtY5M43i1NBS5y4T6",
   essorDeadline: "2027-03-31"
 };
 

@@ -47,8 +47,8 @@ Puis ouvrir http://127.0.0.1:8080/. Un serveur est nécessaire (les liens absolu
 | Clé | Rôle | Valeur actuelle |
 | --- | --- | --- |
 | `contactEmail` | Destinataire des demandes de cadrage | courriel personnel |
-| `formEndpoint` | Service de formulaires sans serveur (Formspree, Basin, Web3Forms…). Vide = le formulaire ouvre le client courriel avec un résumé structuré. | vide |
-| `bookingUrl` | Lien de prise de rendez-vous (Google Calendar « Planification de rendez-vous », Calendly). Vide = bouton masqué. | vide |
+| `formEndpoint` | Service de formulaires sans serveur. Vide = le formulaire ouvre le client courriel avec un résumé structuré. | Formspree (compte du propriétaire) |
+| `bookingUrl` | Lien de prise de rendez-vous. Vide = bouton masqué. | Google Calendar, rendez-vous de 30 min |
 | `essorDeadline` | Date limite du volet 1B d'ESSOR, affichée en compte à rebours | 2027-03-31 |
 
 Si un service de formulaires est branché, l'indiquer dans la section 4 de la politique de confidentialité.
@@ -73,7 +73,7 @@ Les balises `canonical`, `og:url` et le `sitemap.xml` pointent déjà vers `http
 
 - **Phase 1 (en ligne)** : socle B2B en français, six pages, formulaire de cadrage, politique Loi 25, simulateur d'admissibilité.
 - **Phase 2 (en ligne)** : version anglaise sous `/en/` avec `hreflang`, sélecteur FR/EN, JS bilingue.
-- **Phase 2 (reste)** : brancher `formEndpoint` et `bookingUrl` dans `app.js` (comptes à créer par le propriétaire), publier les premières études de cas chiffrées avec l'accord des clients.
+- **Phase 2 (reste)** : publier les premières études de cas chiffrées avec l'accord des clients.
 - **Phase 3** : identité de firme, espace ressources (gouvernance TI, repreneuriat), portfolio de démonstrateurs.
 
 ## Confidentialité
