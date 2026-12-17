@@ -46,6 +46,7 @@
           <a href="/services/">Services</a>
           <a href="/subventions/">Subventions</a>
           <a href="/realisations/">Réalisations</a>
+          <a href="/partenaires/">Partenaires</a>
           <a href="/a-propos/">À propos</a>
           <a href="/contact/">Contact</a>
           <div class="nav-cta"><a class="button button-primary button-block" href="/contact/">Planifier un cadrage de 30 min</a></div>
@@ -115,8 +116,8 @@
                       </label>
                       <label class="profile-option">
                         <input type="radio" name="profile" value="prescripteur">
-                        <strong>Cabinet ou partenaire prescripteur</strong>
-                        <span>Comptable, firme de subventions ou consultant : je réfère un client ou propose un partenariat.</span>
+                        <strong>Prescripteur ou partenaire</strong>
+                        <span>Comptable, firme de subventions, agence web, intégrateur ou cabinet-conseil : je réfère un client, je sous-traite un volet ou je propose un partenariat.</span>
                       </label>
                       <label class="profile-option">
                         <input type="radio" name="profile" value="dsi">
@@ -138,6 +139,16 @@
                 <div class="field full">
                   <label for="organisation">Entreprise ou organisation <span aria-hidden="true">*</span></label>
                   <input type="text" id="organisation" name="organisation" autocomplete="organization" required>
+                </div>
+                <div class="field full">
+                  <label for="intention">Votre intention <span aria-hidden="true">*</span></label>
+                  <select id="intention" name="intention" required>
+                    <option value="">Choisir…</option>
+                    <option value="diagnostic">Un diagnostic d'architecture pour une entreprise</option>
+                    <option value="automatisation">Automatiser ou intégrer un flux précis</option>
+                    <option value="demo">Une démonstration (assistant de préconsultation ou autre solution)</option>
+                    <option value="partenariat">Un partenariat, de la sous-traitance ou de la marque blanche</option>
+                  </select>
                 </div>
 
                 <!-- Dirigeant -->
@@ -236,6 +247,7 @@
                       <option value="comptable">Cabinet comptable</option>
                       <option value="subventions">Firme de subventions</option>
                       <option value="consultant">Consultant ou firme-conseil</option>
+                      <option value="agence">Agence web, intégrateur ou firme de développement</option>
                       <option value="association">Association, chambre de commerce ou organisme de développement</option>
                       <option value="autre">Autre</option>
                     </select>
@@ -246,6 +258,7 @@
                       <option value="">Choisir…</option>
                       <option value="referer">Référer un client PME</option>
                       <option value="partenariat">Explorer un partenariat prescripteur</option>
+                      <option value="soustraitance">Sous-traiter ou confier un volet technique en marque blanche</option>
                       <option value="cofinancement">Monter un dossier ESSOR ou Circuit Numérique ensemble</option>
                     </select>
                   </div>
@@ -349,6 +362,7 @@
               <li><a href="/services/">Services et offre B2B</a></li>
               <li><a href="/subventions/">Financement et subventions</a></li>
               <li><a href="/realisations/">Réalisations</a></li>
+              <li><a href="/partenaires/">Partenaires et marque blanche</a></li>
               <li><a href="/a-propos/">À propos et gouvernance</a></li>
               <li><a href="/contact/">Contact et cadrage</a></li>
             </ul>

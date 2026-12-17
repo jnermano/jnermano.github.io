@@ -108,4 +108,22 @@
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://jnermano.com/en/contact/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jnermano.com/contact/"/>
   </url>
+  <url>
+    <loc>https://jnermano.com/partenaires/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://jnermano.com/partenaires/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://jnermano.com/en/partners/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jnermano.com/partenaires/"/>
+  </url>
+  <url>
+    <loc>https://jnermano.com/en/partners/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://jnermano.com/partenaires/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://jnermano.com/en/partners/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jnermano.com/partenaires/"/>
+  </url>
 </urlset>

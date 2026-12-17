@@ -397,8 +397,8 @@ function initSimulator() {
 
 /* ---------- Formulaire de cadrage ---------- */
 const PROFILE_LABELS = {
-  fr: { dirigeant: "Dirigeant ou dirigeante de PME", prescripteur: "Cabinet ou partenaire prescripteur", dsi: "Organisation cherchant un architecte ou DSI à temps partagé" },
-  en: { dirigeant: "SME owner or executive", prescripteur: "Accounting firm or referral partner", dsi: "Organization seeking a solutions architect or fractional CIO" }
+  fr: { dirigeant: "Dirigeant ou dirigeante de PME", prescripteur: "Prescripteur ou partenaire", dsi: "Organisation cherchant un architecte ou DSI à temps partagé" },
+  en: { dirigeant: "SME owner or executive", prescripteur: "Referral partner or agency", dsi: "Organization seeking a solutions architect or fractional CIO" }
 }[LANG];
 
 function labelFor(field) {
@@ -445,6 +445,15 @@ function initContactForm() {
   if (programme && programmeField) {
     const map = { essor1b: "essor", essor1c: "essor", circuit: "circuit", direct: "aucun" };
     programmeField.value = map[programme] || programmeField.value;
+  }
+  const intention = params.get("intention");
+  const intentionField = form.elements.intention;
+  if (intention && intentionField && [...intentionField.options].some((o) => o.value === intention)) {
+    intentionField.value = intention;
+    if (intention === "partenariat") {
+      const partnerRadio = $("input[name='profile'][value='prescripteur']", form);
+      if (partnerRadio) { partnerRadio.checked = true; showProfile("prescripteur"); }
+    }
   }
 
   const booking = $("#booking-link");
@@ -510,6 +519,7 @@ function initContactForm() {
         delete payload.website;
         payload._subject = T.formSubject;
         payload.langue = LANG;
+        payload.page = location.pathname;
         payload.resume = summary;
         const response = await fetch(CONFIG.formEndpoint, {
           method: "POST",

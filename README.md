@@ -14,6 +14,7 @@ index.html              Accueil
 services/index.html     Services et offre B2B (onglets, FAQ)
 subventions/index.html  Financement et subventions (simulateur d'admissibilité)
 realisations/index.html Réalisations (filtres, fiches détaillées)
+partenaires/index.html  Partenaires et marque blanche (agences, intégrateurs, cabinets)
 a-propos/index.html     À propos et gouvernance (ligne du temps, certifications)
 contact/index.html      Contact et cadrage (formulaire conditionnel)
 confidentialite/index.html  Politique de confidentialité (Loi 25)
