@@ -281,6 +281,7 @@ strong { font-weight: 720; }
 }
 .hero .lead { margin-top: 22px; max-width: 58ch; font-size: 19px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.hero-signature { margin: -6px 0 24px; font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #ffb570; }
 .hero-note { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px 18px; color: var(--on-navy-muted); font-size: 14px; }
 .hero-note span { display: inline-flex; align-items: center; gap: 7px; }
 .hero-note .icon { width: 16px; height: 16px; color: #8fd3a5; }
@@ -298,7 +299,8 @@ strong { font-weight: 720; }
 .hero-card ul { margin: 16px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; }
 .hero-card li { display: flex; gap: 12px; align-items: flex-start; font-size: 14.5px; color: var(--on-navy); }
 .hero-card li .icon { color: #ffb570; margin-top: 2px; width: 18px; height: 18px; }
-.hero-card .text-link { color: #ffb570; margin-top: 18px; }
+.hero-card .button-block { margin-top: 18px; }
+.hero-card .text-link { color: #ffb570; margin-top: 14px; }
 .hero-portrait-wrap { display: flex; justify-content: center; }
 .hero-portrait {
   width: 100%; max-width: 420px; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%;
@@ -320,6 +322,7 @@ strong { font-weight: 720; }
 .proof-value { font-size: 34px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; color: var(--navy); }
 [data-theme="dark"] .proof-value { color: var(--accent); }
 .proof-label { color: var(--muted); font-size: 14px; line-height: 1.4; }
+.proof-plus { display: block; margin-top: 4px; font-size: 14px; font-weight: 700; letter-spacing: 0; color: var(--accent); }
 
 /* ---------- Cards & grids ---------- */
 .grid { display: grid; gap: 22px; }
@@ -438,6 +441,10 @@ strong { font-weight: 720; }
 .stat-value .vs { font-size: 20px; color: var(--on-navy-muted); font-weight: 600; margin: 0 6px; }
 .stat-label { margin-top: 10px; color: var(--on-navy); font-size: 15px; }
 .stat-source { margin-top: 8px; font-size: 12.5px; color: var(--on-navy-muted); }
+.stat-source a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.stat-source a:hover { color: #fff; }
+.program-source { margin-top: 10px; font-size: 13px; color: var(--muted); }
+.program-source a { color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- Tabs ---------- */
 .tabs { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); overflow: hidden; }
