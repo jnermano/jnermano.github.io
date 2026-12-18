@@ -3,7 +3,7 @@
    ========================================================= */
 
 const CONFIG = {
-  contactEmail: "jnermano86@gmail.com",
+  contactEmail: "contact@jnermano.com",
   // Point de terminaison d'un service de formulaires sans serveur (ex. Formspree : https://formspree.io/f/xxxxxxx).
   // Laisser vide pour le mode courriel (Gmail / mailto) avec résumé structuré.
   formEndpoint: "https://formspree.io/f/xwlbkanl",
