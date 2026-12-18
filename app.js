@@ -126,67 +126,12 @@ function initNavigation() {
   window.matchMedia("(min-width: 861px)").addEventListener("change", (event) => { if (event.matches) setOpen(false); });
 }
 
-/* ---------- Apparition au défilement ---------- */
-function initReveal() {
-  const elements = $$(".reveal");
-  if (!elements.length) return;
-  if (prefersReducedMotion || !("IntersectionObserver" in window)) {
-    elements.forEach((element) => element.classList.add("visible"));
-    return;
-  }
-  const observer = new IntersectionObserver((entries, obs) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.add("visible");
-      obs.unobserve(entry.target);
-    });
-  }, { threshold: 0.05, rootMargin: "0px 0px -24px 0px" });
-  elements.forEach((element) => observer.observe(element));
-}
-
-/* ---------- Compteurs animés ---------- */
+/* ---------- Format des nombres ---------- */
 function formatNumber(value, decimals) {
   const out = value.toLocaleString(LOCALE, { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
   return LANG === "fr" ? out.replace(/\u00a0/g, "\u202f") : out;
 }
 
-function initCounters() {
-  const counters = $$("[data-count]");
-  if (!counters.length) return;
-
-  const render = (element, value) => {
-    const decimals = Number(element.dataset.decimals || 0);
-    element.textContent = `${element.dataset.prefix || ""}${formatNumber(value, decimals)}${element.dataset.suffix || ""}`;
-  };
-
-  const animate = (element) => {
-    const target = Number(element.dataset.count);
-    const duration = Number(element.dataset.duration || 1400);
-    const start = performance.now();
-    const step = (now) => {
-      const progress = Math.min((now - start) / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      render(element, target * eased);
-      if (progress < 1) requestAnimationFrame(step);
-      else render(element, target);
-    };
-    requestAnimationFrame(step);
-  };
-
-  if (prefersReducedMotion || !("IntersectionObserver" in window)) {
-    counters.forEach((element) => render(element, Number(element.dataset.count)));
-    return;
-  }
-  counters.forEach((element) => render(element, 0));
-  const observer = new IntersectionObserver((entries, obs) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      animate(entry.target);
-      obs.unobserve(entry.target);
-    });
-  }, { threshold: 0.4 });
-  counters.forEach((element) => observer.observe(element));
-}
 
 /* ---------- Sélecteur de besoin (accueil) ---------- */
 function initNeedSelector() {
@@ -550,8 +495,6 @@ function initYear() {
 
 initTheme();
 initNavigation();
-initReveal();
-initCounters();
 initNeedSelector();
 initTabs();
 initWorkFilters();

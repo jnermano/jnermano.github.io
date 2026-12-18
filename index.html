@@ -97,7 +97,7 @@
       <section class="hero on-dark" aria-labelledby="hero-title">
         <div class="container hero-grid">
           <div>
-            <p class="eyebrow">Architecte de solutions · DSI à temps partagé · Grand Montréal et Québec</p>
+            <p class="hero-kicker">Architecte de solutions · DSI à temps partagé · Grand Montréal et Québec</p>
             <h1 id="hero-title">Faites travailler vos systèmes pour votre entreprise.</h1>
             <p class="lead">Automatisez vos processus, connectez vos logiciels et exploitez vos données avec des solutions sécurisées, adaptées à vos opérations et conçues pour évoluer avec votre PME.</p>
             <p class="hero-signature">Architecture. Automatisation. Performance.</p>
@@ -117,17 +117,59 @@
               <span><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg>Honoraires du diagnostic créditables sur la mise en œuvre</span>
             </div>
           </div>
-          <aside class="hero-card" aria-labelledby="hero-card-title">
-            <p class="eyebrow">Financement public</p>
+          <figure class="hero-schema">
+            <svg viewBox="0 0 520 404" role="img" aria-labelledby="schema-title">
+              <title id="schema-title">Carte des systèmes d'une PME de services</title>
+              <line class="schema-link" x1="260" y1="200" x2="95" y2="53"/>
+              <line class="schema-link" x1="260" y1="200" x2="425" y2="53"/>
+              <line class="schema-link" x1="260" y1="200" x2="95" y2="200"/>
+              <line class="schema-link schema-link-manual" x1="260" y1="200" x2="425" y2="200"/>
+              <line class="schema-link schema-link-manual" x1="260" y1="200" x2="95" y2="347"/>
+              <line class="schema-link" x1="260" y1="200" x2="425" y2="347"/>
+              <rect class="schema-node" x="20" y="28" width="150" height="50" rx="3"/>
+              <text class="schema-text" x="95" y="49" text-anchor="middle">ERP</text>
+              <text class="schema-sub" x="95" y="66" text-anchor="middle">Comptabilité et stocks</text>
+              <rect class="schema-node" x="350" y="28" width="150" height="50" rx="3"/>
+              <text class="schema-text" x="425" y="49" text-anchor="middle">CRM</text>
+              <text class="schema-sub" x="425" y="66" text-anchor="middle">Ventes et clients</text>
+              <rect class="schema-node" x="20" y="175" width="150" height="50" rx="3"/>
+              <text class="schema-text" x="95" y="196" text-anchor="middle">Site web</text>
+              <text class="schema-sub" x="95" y="213" text-anchor="middle">Commandes et formulaires</text>
+              <rect class="schema-node" x="350" y="175" width="150" height="50" rx="3"/>
+              <text class="schema-text" x="425" y="196" text-anchor="middle">Fournisseurs</text>
+              <text class="schema-sub" x="425" y="213" text-anchor="middle">Factures et bons de commande</text>
+              <rect class="schema-node" x="20" y="322" width="150" height="50" rx="3"/>
+              <text class="schema-text" x="95" y="343" text-anchor="middle">Courriels</text>
+              <text class="schema-sub" x="95" y="360" text-anchor="middle">Pièces jointes et Excel</text>
+              <rect class="schema-node" x="350" y="322" width="150" height="50" rx="3"/>
+              <text class="schema-text" x="425" y="343" text-anchor="middle">Tableau de bord</text>
+              <text class="schema-sub" x="425" y="360" text-anchor="middle">Direction</text>
+              <rect class="schema-node schema-hub" x="170" y="172" width="180" height="56" rx="3"/>
+              <text class="schema-text" x="260" y="195" text-anchor="middle">Données de référence</text>
+              <text class="schema-sub" x="260" y="213" text-anchor="middle">entrepôt et règles communes</text>
+              <line class="schema-link" x1="20" y1="394" x2="44" y2="394"/>
+              <text class="schema-legend" x="52" y="398">Flux automatisé (API)</text>
+              <line class="schema-link schema-link-manual" x1="250" y1="394" x2="274" y2="394"/>
+              <text class="schema-legend" x="282" y="398">Saisie manuelle à remplacer</text>
+            </svg>
+            <figcaption>Carte des systèmes d'une PME de services type, telle que produite à l'étape du diagnostic. Les liens pointillés sont les saisies manuelles à automatiser en premier.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ===== Financement ===== -->
+      <section class="funding-band" aria-labelledby="hero-card-title">
+        <div class="container">
+          <div class="funding-card">
             <h2 id="hero-card-title">Compatible ESSOR (volets 1B et 1C) et Circuit Numérique PME MTL</h2>
             <ul>
-              <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span><strong>Jusqu'à 50 %</strong> des honoraires du diagnostic remboursés par ESSOR 1B (plafond de 20 000 $).</span></li>
-              <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span><strong>Jusqu'à 50 %</strong> de la mise en œuvre par ESSOR 1C (plafond de 50 000 $) ou <strong>9 000 $</strong> d'accompagnement Circuit Numérique.</span></li>
-              <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Offre de service rédigée en français, au format attendu par les bailleurs de fonds.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span><strong>Jusqu'à 50 %</strong> des honoraires du diagnostic remboursés par ESSOR 1B (plafond de 20 000 $).</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span><strong>Jusqu'à 50 %</strong> de la mise en œuvre par ESSOR 1C (plafond de 50 000 $) ou <strong>9 000 $</strong> d'accompagnement Circuit Numérique.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Offre de service rédigée en français, au format attendu par les bailleurs de fonds.</span></li>
             </ul>
-            <a class="button button-primary button-block" href="/subventions/#simulateur">Vérifier mon admissibilité</a>
+            <a class="button button-primary" href="/subventions/#simulateur">Vérifier mon admissibilité</a>
             <a class="text-link" href="/subventions/">Comprendre les programmes <svg class="icon" aria-hidden="true"><use href="/img/icons.svg#arrow-right"/></svg></a>
-          </aside>
+          </div>
         </div>
       </section>
 
@@ -135,11 +177,11 @@
       <section class="proof-band" aria-label="Repères de crédibilité">
         <div class="container proof-grid">
           <div class="proof-item">
-            <span class="proof-value"><span data-count="6" data-suffix=" ans">6 ans</span></span>
+            <span class="proof-value">6 ans</span>
             <span class="proof-label">au secteur public québécois, sur des systèmes où fiabilité et sécurité sont des exigences réglementaires</span>
           </div>
           <div class="proof-item">
-            <span class="proof-value"><span data-count="56000" data-suffix="+">56 000+</span></span>
+            <span class="proof-value">56 000+</span>
             <span class="proof-label">utilisateurs actifs quotidiens sur Tchalam, une plateforme que j'ai fondée et architecturée</span>
           </div>
           <div class="proof-item">
@@ -147,7 +189,7 @@
             <span class="proof-label">bases de données (Université Côte d'Azur), puis gestion des TI (Université Laval, 2026–2028)</span>
           </div>
           <div class="proof-item">
-            <span class="proof-value"><span data-count="10" data-suffix="+ ans">10+ ans</span></span>
+            <span class="proof-value">10+ ans</span>
             <span class="proof-label">en architecture et développement full stack : .NET, SQL Server, API REST/SOAP, mobile</span>
           </div>
         </div>
@@ -156,12 +198,11 @@
       <!-- ===== Sélecteur de besoin ===== -->
       <section class="section" aria-labelledby="need-title">
         <div class="container">
-          <div class="section-heading reveal">
-            <p class="eyebrow">Par où commencer</p>
+          <div class="section-heading">
             <h2 id="need-title">Quel est le goulot d'étranglement de votre entreprise aujourd'hui?</h2>
             <p class="lead">Choisissez la situation qui vous ressemble. Chaque réponse montre ce que le diagnostic livre concrètement, sans jargon.</p>
           </div>
-          <div class="reveal">
+          <div>
             <div class="need-chips" role="group" aria-label="Situations courantes">
               <button class="need-chip" type="button" data-need="excel" aria-pressed="true">Nous vivons dans Excel et les courriels</button>
               <button class="need-chip" type="button" data-need="systems" aria-pressed="false">Nos systèmes ne se parlent pas</button>
@@ -256,12 +297,11 @@
       <!-- ===== Parcours en trois temps ===== -->
       <section class="section section-alt" aria-labelledby="path-title">
         <div class="container">
-          <div class="section-heading reveal">
-            <p class="eyebrow">Un parcours en trois temps</p>
+          <div class="section-heading">
             <h2 id="path-title">On diagnostique avant de construire. Jamais l'inverse.</h2>
             <p class="lead">Un parcours balisé, directement compatible avec les exigences documentaires d'Investissement Québec et de PME MTL.</p>
           </div>
-          <div class="path path-3 reveal">
+          <div class="path path-3">
             <article class="path-step">
               <span class="path-step-number">Étape 1</span>
               <h3>Diagnostic d'architecture, données et automatisation</h3>
@@ -283,7 +323,7 @@
               <div class="funding"><strong>Accompagnement récurrent :</strong> banque d'heures mensuelle ou <a href="/services/#recurrent">DSI à temps partagé</a>, portée et niveau de service fixés avant signature, réversibilité garantie.</div>
             </article>
           </div>
-          <div class="grid grid-2 reveal" style="margin-top:22px">
+          <div class="grid grid-2" style="margin-top:22px">
             <div class="callout callout-ok">
               <svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg>
               <p><strong>Crédit des honoraires.</strong> Les honoraires du diagnostic sont crédités, en partie ou en totalité, sur la phase de mise en œuvre lorsque vous la confiez à la même équipe.</p>
@@ -297,26 +337,25 @@
       </section>
 
       <!-- ===== Contexte marché ===== -->
-      <section class="section section-navy on-dark" aria-labelledby="market-title">
+      <section class="section section-alt" aria-labelledby="market-title">
         <div class="container">
-          <div class="section-heading reveal">
-            <p class="eyebrow">Pourquoi maintenant</p>
+          <div class="section-heading">
             <h2 id="market-title">Presque toutes les PME sont numérisées. Très peu sont réellement intégrées.</h2>
             <p class="lead">L'écart entre « utiliser des outils » et « disposer d'un système » est exactement là où se perdent les marges, les heures et les décisions.</p>
           </div>
           <div class="stat-grid">
-            <div class="stat reveal">
-              <div class="stat-value"><span data-count="96" data-suffix=" %">96 %</span><span class="vs">contre</span><span data-count="30" data-suffix=" %">30 %</span></div>
+            <div class="stat">
+              <div class="stat-value">96 %<span class="vs">contre</span>30 %</div>
               <p class="stat-label">des PME canadiennes investissent dans les technologies numériques, mais seulement 30 % utilisent l'IA générative. Celles qui le font sont 24 % plus productives.</p>
               <p class="stat-source"><a href="https://www.bdc.ca/fr/a-propos/centre-des-medias/communiques-presse/occasion-350g-prochaine-phase-croissance-canada-portee-par-ia-et-numerique" target="_blank" rel="noopener noreferrer">BDC, étude sur la maturité numérique, 3 juin 2026</a></p>
             </div>
-            <div class="stat reveal reveal-delay-1">
-              <div class="stat-value"><span data-count="12.2" data-decimals="1" data-suffix=" %">12,2 %</span></div>
+            <div class="stat">
+              <div class="stat-value">12,2 %</div>
               <p class="stat-label">des entreprises canadiennes utilisaient l'IA pour produire des biens ou livrer des services au deuxième trimestre de 2025, deux fois plus qu'un an plus tôt. L'intégration aux systèmes existants reste le vrai chantier.</p>
               <p class="stat-source"><a href="https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2025011-fra.htm" target="_blank" rel="noopener noreferrer">Statistique Canada, Enquête canadienne sur la situation des entreprises, T2 2025</a></p>
             </div>
-            <div class="stat reveal reveal-delay-2">
-              <div class="stat-value"><span data-count="61" data-suffix=" %">61 %</span></div>
+            <div class="stat">
+              <div class="stat-value">61 %</div>
               <p class="stat-label">des PME québécoises accompagnées par le PCAN ont enregistré une hausse de leur chiffre d'affaires; Montréal représentait 23 % des 11 500 demandes.</p>
               <p class="stat-source"><a href="https://www.sadc-cae.ca/fr/transformation-numerique-6-pme-quebecoises-sur-10-voient-leur-chiffre-daffaires-grimper-grace-au-pcan/" target="_blank" rel="noopener noreferrer">Bilan PCAN-Québec 2022-2025, FCCQ et Réseau des SADC+CAE, avril 2025</a></p>
             </div>
@@ -327,46 +366,40 @@
       <!-- ===== Piliers de crédibilité ===== -->
       <section class="section" aria-labelledby="pillars-title">
         <div class="container">
-          <div class="section-heading reveal">
-            <p class="eyebrow">Quatre repères vérifiables</p>
+          <div class="section-heading">
             <h2 id="pillars-title">La rigueur du secteur public, la vitesse du produit, la méthode de l'architecte.</h2>
           </div>
           <div class="grid grid-4">
-            <article class="card card-hover reveal">
-              <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#landmark"/></svg></span>
+            <article class="card">
               <h3>Rigueur institutionnelle</h3>
               <p>Six ans comme professionnel du logiciel dans un organisme public québécois, sur la conception, l'évolution et la maintenance de solutions où fiabilité, sécurité et gestion des données ne se négocient pas.</p>
             </article>
-            <article class="card card-hover reveal reveal-delay-1">
-              <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#layers"/></svg></span>
+            <article class="card">
               <h3>Architecture et données éprouvées</h3>
               <p>Plus de dix ans en développement full stack (.NET, SQL Server, services SOAP/REST, SIG, Android) et une maîtrise en modélisation, entrepôts et administration de bases de données.</p>
             </article>
-            <article class="card card-hover reveal reveal-delay-2">
-              <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#smartphone"/></svg></span>
+            <article class="card">
               <h3>Culture produit à grande échelle</h3>
               <p>Fondateur et architecte de Tchalam : plus d'un million de téléchargements, 4,5 étoiles sur 16 000 avis et plus de 56 000 utilisateurs actifs chaque jour.</p>
             </article>
-            <article class="card card-hover reveal reveal-delay-3">
-              <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#graduation"/></svg></span>
+            <article class="card">
               <h3>Gouvernance TI certifiée</h3>
               <p>Maîtrise en gestion des technologies de l'information à l'Université Laval (COBIT 2019, architecture d'entreprise, sécurité, IA pour gestionnaires) et certification MCSD: App Builder.</p>
             </article>
           </div>
-          <p class="reveal" style="margin-top:28px"><a class="text-link" href="/a-propos/">Lire le parcours complet <svg class="icon" aria-hidden="true"><use href="/img/icons.svg#arrow-right"/></svg></a></p>
+          <p style="margin-top:28px"><a class="text-link" href="/a-propos/">Lire le parcours complet <svg class="icon" aria-hidden="true"><use href="/img/icons.svg#arrow-right"/></svg></a></p>
         </div>
       </section>
 
       <!-- ===== Aperçu des réalisations ===== -->
       <section class="section section-alt" aria-labelledby="work-title">
         <div class="container">
-          <div class="section-heading reveal">
-            <p class="eyebrow">Réalisations</p>
+          <div class="section-heading">
             <h2 id="work-title">Deux univers, une même exigence d'exécution.</h2>
             <p class="lead">Systèmes d'entreprise en environnement exigeant d'un côté; produits mobiles utilisés par des dizaines de milliers de personnes chaque jour de l'autre.</p>
           </div>
           <div class="work-grid">
-            <article class="work-card reveal">
+            <article class="work-card">
               <div class="work-visual work-visual-navy"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#landmark"/></svg></div>
               <div class="work-body">
                 <p class="work-kicker">Entreprise et architecture</p>
@@ -375,7 +408,7 @@
                 <div class="work-actions"><a class="text-link" href="/realisations/#entreprise">Voir les systèmes d'entreprise <svg class="icon" aria-hidden="true"><use href="/img/icons.svg#arrow-right"/></svg></a></div>
               </div>
             </article>
-            <article class="work-card reveal reveal-delay-1">
+            <article class="work-card">
               <div class="work-visual work-visual-phones" aria-hidden="true">
                 <img src="/img/projects/tchalam-01.png" alt="" width="345" height="592" loading="lazy">
                 <img src="/img/projects/tchalam-02.png" alt="" width="345" height="592" loading="lazy">
@@ -388,7 +421,7 @@
                 <div class="work-actions"><a class="text-link" href="/realisations/#mobile">Voir les produits mobiles <svg class="icon" aria-hidden="true"><use href="/img/icons.svg#arrow-right"/></svg></a></div>
               </div>
             </article>
-            <article class="work-card reveal reveal-delay-2">
+            <article class="work-card">
               <div class="work-visual"><img src="/img/projects/intake-assistant.jpg" alt="Interface d'un assistant de qualification montrant une conversation et une fiche structurée" width="1280" height="1231" loading="lazy"></div>
               <div class="work-body">
                 <p class="work-kicker">IA encadrée</p>
@@ -405,7 +438,6 @@
       <section class="cta-band on-dark" aria-labelledby="cta-title">
         <div class="container">
           <div>
-            <p class="eyebrow">Prochaine étape</p>
             <h2 id="cta-title">Un cadrage de 30 minutes, avant toute dépense.</h2>
             <p>Un formulaire de trois minutes identifie votre goulot prioritaire, la présence de données sensibles et votre admissibilité probable aux programmes. Vous repartez avec une recommandation écrite, que vous poursuiviez ou non.</p>
           </div>

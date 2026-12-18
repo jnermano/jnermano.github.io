@@ -7,7 +7,7 @@ Site statique bilingue (français par défaut, anglais sous `/en/`) d'Ermano Nic
 
 ## Architecture
 
-Aucune compilation, aucune dépendance locale, aucun service tiers chargé par le site (pas de CDN, pas de police externe, pas de témoin de suivi).
+Aucune compilation, aucune dépendance locale, aucun service tiers chargé par le site (pas de CDN, pas de police externe : Fraunces est servie depuis `fonts/`, pas de témoin de suivi).
 
 ```
 index.html              Accueil
@@ -21,8 +21,9 @@ confidentialite/index.html  Politique de confidentialité (Loi 25)
 en/…                    Version anglaise : /en/, /en/services/, /en/grants/, /en/case-studies/, /en/about/, /en/contact/, /en/privacy/
 404.html                Page introuvable (bilingue)
 styles.css              Design system (clair/sombre, responsive)
-app.js                  Interactions : menu, thème, compteurs, onglets, filtres, simulateur, formulaire
+app.js                  Interactions : menu, thème, onglets, filtres, simulateur, formulaire
 img/icons.svg           Sprite d'icônes (dérivées de Lucide, licence ISC)
+fonts/                  Fraunces (titres), auto-hébergée, licence SIL OFL 1.1
 sitemap.xml, robots.txt
 ```
 
