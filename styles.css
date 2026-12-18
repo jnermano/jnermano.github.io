@@ -346,6 +346,7 @@ button.text-link { background: none; border: 0; border-bottom: 1px solid transpa
 .card-list { margin: 16px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
 .card-list li { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; color: var(--slate); }
 .card-list .icon { width: 18px; height: 18px; color: var(--ok); margin-top: 3px; }
+.card-list-neutral .icon { color: var(--muted); }
 .card-navy .card-list li { color: var(--on-navy); }
 .card-navy .card-list .icon { color: #8fd3a5; }
 .tag-list { display: flex; flex-wrap: wrap; gap: 6px 0; margin-top: 14px; }
@@ -572,7 +573,7 @@ dialog.sheet::backdrop { background: rgba(8, 18, 42, 0.6); backdrop-filter: blur
   display: inline-block; margin-bottom: 14px;
   font-size: 12.5px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-strong);
 }
-html[lang="en"] .step::before { content: "Step " counter(step); }
+:lang(en) .step::before { content: "Step " counter(step); }
 [data-theme="dark"] .step::before { color: var(--accent); }
 .step h3 { font-size: 17px; margin-bottom: 8px; }
 .step p { color: var(--muted); font-size: 14.5px; }
@@ -734,7 +735,10 @@ fieldset.conditional[hidden] { display: none; }
   .funding-card > .button { grid-column: 2; grid-row: 1; }
   .funding-card > .text-link { grid-column: 1 / -1; grid-row: 3; }
   .header-actions .button-small { display: none; }
-  .site-nav a { padding: 8px 7px; font-size: 13px; }
+  .site-nav a { padding: 8px 4px; font-size: 12.5px; }
+  .site-nav a[aria-current="page"]::after { left: 4px; right: 4px; }
+  .brand-text { max-width: 150px; }
+  .lang-switch { padding: 0 8px; }
 }
 
 @media (max-width: 1024px) {
