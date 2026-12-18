@@ -335,6 +335,7 @@ button.text-link { background: none; border: 0; border-bottom: 1px solid transpa
 .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.catalogue { max-width: 760px; }
 .card { padding: 22px 0 0; border-top: 1px solid var(--navy); }
 .card h3 { font-size: 20px; margin-bottom: 10px; }
 .card p { color: var(--slate); font-size: 15px; }
