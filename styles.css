@@ -180,7 +180,7 @@ strong { font-weight: 720; }
 .site-nav a {
   position: relative;
   white-space: nowrap;
-  padding: 8px 8px;
+  padding: 8px 6px;
   color: var(--slate);
   font-size: 13.5px; font-weight: 640;
   text-decoration: none;
@@ -190,7 +190,7 @@ strong { font-weight: 720; }
 .site-nav a:hover { color: var(--ink); background: var(--surface-2); }
 .site-nav a[aria-current="page"] { color: var(--ink); }
 .site-nav a[aria-current="page"]::after {
-  content: ""; position: absolute; left: 8px; right: 8px; bottom: 2px;
+  content: ""; position: absolute; left: 6px; right: 6px; bottom: 2px;
   height: 2px; background: var(--accent); border-radius: 2px;
 }
 
@@ -698,6 +698,9 @@ fieldset.conditional[hidden] { display: none; }
 .page-head .lead { margin-top: 16px; }
 .page-head-navy { background: var(--navy-deep); color: var(--on-navy); border-bottom: 0; }
 .page-head-navy h1 { color: #fff; }
+.page-kicker { margin: 0 0 16px; font-size: 14.5px; color: var(--muted); }
+.page-kicker a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.page-head-navy .page-kicker { color: var(--on-navy-muted); }
 
 /* ---------- Footer ---------- */
 .site-footer { background: var(--navy-deep); color: var(--on-navy-muted); padding: 56px 0 28px; font-size: 14px; border-top: 1px solid rgba(255,255,255,0.08); }
@@ -716,10 +719,10 @@ fieldset.conditional[hidden] { display: none; }
 @keyframes fade-up { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 
 /* ---------- Responsive ---------- */
+/* Eight links: the brand already leads home, so the Home link only shows in the mobile menu. */
+.site-nav > a[href="/"], .site-nav > a[href="/en/"] { display: none; }
 @media (max-width: 1500px) {
   .brand-tagline { display: none; }
-  /* Seven links: the brand already leads home, so the Home link only shows in the mobile menu. */
-  .site-nav > a[href="/"], .site-nav > a[href="/en/"] { display: none; }
 }
 
 @media (max-width: 1120px) {

@@ -126,4 +126,40 @@
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://jnermano.com/en/partners/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jnermano.com/partenaires/"/>
   </url>
+  <url>
+    <loc>https://jnermano.com/solutions/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://jnermano.com/solutions/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://jnermano.com/en/solutions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jnermano.com/solutions/"/>
+  </url>
+  <url>
+    <loc>https://jnermano.com/en/solutions/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://jnermano.com/solutions/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://jnermano.com/en/solutions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jnermano.com/solutions/"/>
+  </url>
+  <url>
+    <loc>https://jnermano.com/solutions/assistant-preconsultation/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://jnermano.com/solutions/assistant-preconsultation/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://jnermano.com/en/solutions/intake-assistant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jnermano.com/solutions/assistant-preconsultation/"/>
+  </url>
+  <url>
+    <loc>https://jnermano.com/en/solutions/intake-assistant/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://jnermano.com/solutions/assistant-preconsultation/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://jnermano.com/en/solutions/intake-assistant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jnermano.com/solutions/assistant-preconsultation/"/>
+  </url>
 </urlset>
