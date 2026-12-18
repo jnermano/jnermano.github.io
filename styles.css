@@ -396,6 +396,11 @@ button.text-link { background: none; border: 0; border-bottom: 1px solid transpa
 .path-step .funding a { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
 .path-note { margin-top: 28px; font-size: 14px; color: var(--muted); }
 
+/* ---------- Demonstrator capture ---------- */
+.capture { margin: 0 0 36px; }
+.capture img { width: 100%; max-width: 900px; height: auto; border: 1px solid var(--line-strong); border-radius: var(--radius); }
+.capture figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); }
+
 /* ---------- Fictional exchange ---------- */
 .exchange { margin: 36px 0 0; max-width: 720px; display: grid; gap: 12px; }
 .exchange figcaption { font-size: 13px; color: var(--muted); }

@@ -401,6 +401,15 @@ function initContactForm() {
       if (partnerRadio) { partnerRadio.checked = true; showProfile("prescripteur"); }
     }
   }
+  const bottleneck = form.elements.goulot;
+  const bottleneckMark = bottleneck ? $("label[for='bottleneck'] span", form) : null;
+  const syncBottleneck = () => {
+    if (!bottleneck || !intentionField) return;
+    const needed = !["demo", "partenariat"].includes(intentionField.value);
+    bottleneck.required = needed;
+    if (bottleneckMark) bottleneckMark.hidden = !needed;
+  };
+  if (intentionField) { intentionField.addEventListener("change", syncBottleneck); syncBottleneck(); }
 
   const booking = $("#booking-link");
   if (booking) {
