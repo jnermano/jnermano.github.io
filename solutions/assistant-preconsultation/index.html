@@ -103,7 +103,7 @@
               <h3>Ce que change l'assistant</h3>
               <ul class="card-list">
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Un triage structuré dès le premier message, dans la langue du prospect.</span></li>
-                <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Une fiche complète avant l'appel : objectif, pays, statut, échéance, urgence.</span></li>
+                <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Une fiche structurée avant l'appel : objectif, pays, statut, échéance, urgence.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Un refus d'avis par conception, avec une note de sécurité pour le cabinet.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>L'urgence notée dans la fiche, visible dès qu'elle est prête.</span></li>
               </ul>
@@ -120,9 +120,15 @@
           <div class="steps">
             <article class="step"><h3>Conversation bilingue</h3><p>Le prospect écrit en français ou en anglais. L'assistant pose les questions de triage définies pour le cabinet : objectif, pays, citoyenneté, statut, échéance, urgence.</p></article>
             <article class="step"><h3>Fiche structurée</h3><p>Chaque réponse alimente une fiche validée par le serveur. Le modèle de langage reformule et extrait, mais les décisions de parcours restent déterministes.</p></article>
-            <article class="step"><h3>Garde-fous</h3><p>Toute demande d'avis ou d'admissibilité contourne le modèle : réponse fixe, transfert vers un professionnel, note de sécurité dans la fiche.</p></article>
+            <article class="step"><h3>Garde-fous</h3><p>Toute demande d'avis ou d'admissibilité contourne le modèle : réponse fixe, renvoi vers un professionnel, note de sécurité dans la fiche.</p></article>
             <article class="step"><h3>Tableau de bord</h3><p>Le cabinet consulte, filtre et exporte les fiches. Une notification part quand une fiche est prête ou demande une révision humaine.</p></article>
           </div>
+          <figure class="exchange">
+            <figcaption>Exemple d'échange, entièrement fictif</figcaption>
+            <p class="exchange-prospect"><span>Prospect</span>Bonjour, mon permis d'études expire dans trois semaines. Est-ce que je suis admissible à la résidence permanente?</p>
+            <p class="exchange-assistant"><span>Assistant</span>Je ne peux pas évaluer votre admissibilité : c'est le rôle d'un professionnel autorisé, et votre demande lui sera transmise. Pour préparer la rencontre, quel est votre statut actuel au Canada?</p>
+            <p class="exchange-note">Dans la fiche du cabinet : objectif « résidence permanente », échéance dans trois semaines, urgence notée, demande d'avis refusée.</p>
+          </figure>
         </div>
       </section>
 
@@ -180,7 +186,7 @@
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Authentification de production avec facteur multiple, à livrer.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Hébergement choisi avec le cabinet : nuage canadien ou environnement privé.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Évaluation des facteurs relatifs à la vie privée, exigée par la Loi 25.</span></li>
-                <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Modèle de langage : fournisseur américain par défaut, coordonnées masquées ; option d'un fournisseur canadien ou d'un déploiement privé.</span></li>
+                <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Modèle de langage : fournisseur américain par défaut, coordonnées masquées ; option à évaluer d'un fournisseur canadien ou d'un déploiement privé.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Portée, durée et critères de succès écrits avant de commencer.</span></li>
               </ul>
             </article>
@@ -209,7 +215,7 @@
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Vérifier les conflits d'intérêts avant d'ouvrir un dossier à partir d'une fiche.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Informer le prospect qu'il échange avec un assistant automatisé et lui présenter l'avis de confidentialité du cabinet.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Respecter les règles de son ordre professionnel sur la publicité et la relation avec le client.</span></li>
-                <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Fixer la durée de conservation des conversations et des fiches, appliquée au déploiement.</span></li>
+                <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Fixer la durée de conservation des conversations et des fiches ; je la configure au déploiement.</span></li>
               </ul>
             </article>
           </div>

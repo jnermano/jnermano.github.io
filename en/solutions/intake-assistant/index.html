@@ -103,7 +103,7 @@
               <h3>What the assistant changes</h3>
               <ul class="card-list">
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Structured triage from the first message, in the prospect's language.</span></li>
-                <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>A complete file before the call: goal, country, status, deadline, urgency.</span></li>
+                <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>A structured file before the call: goal, country, status, deadline, urgency.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Refusal of advice by design, with a safety note for the firm.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Urgency recorded in the file, visible as soon as it is ready.</span></li>
               </ul>
@@ -120,9 +120,15 @@
           <div class="steps">
             <article class="step"><h3>Bilingual conversation</h3><p>The prospect writes in French or English. The assistant asks the triage questions defined for the firm: goal, country, citizenship, status, deadline, urgency.</p></article>
             <article class="step"><h3>Structured file</h3><p>Each answer feeds a file validated by the server. The language model rephrases and extracts, but workflow decisions stay deterministic.</p></article>
-            <article class="step"><h3>Guardrails</h3><p>Any request for advice or eligibility bypasses the model: fixed reply, handoff to a professional, safety note in the file.</p></article>
+            <article class="step"><h3>Guardrails</h3><p>Any request for advice or eligibility bypasses the model: fixed reply, referral to a professional, safety note in the file.</p></article>
             <article class="step"><h3>Dashboard</h3><p>The firm reviews, filters and exports the files. A notification goes out when a file is ready or needs human review.</p></article>
           </div>
+          <figure class="exchange">
+            <figcaption>Example exchange, entirely fictitious</figcaption>
+            <p class="exchange-prospect"><span>Prospect</span>Hello, my study permit expires in three weeks. Am I eligible for permanent residence?</p>
+            <p class="exchange-assistant"><span>Assistant</span>I cannot assess your eligibility: that is the role of an authorized professional, and your request will be passed on to them. To prepare the meeting, what is your current status in Canada?</p>
+            <p class="exchange-note">In the firm's file: goal "permanent residence", deadline in three weeks, urgency recorded, request for advice refused.</p>
+          </figure>
         </div>
       </section>
 
@@ -180,7 +186,7 @@
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Production authentication with multi-factor, to be delivered.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Hosting chosen with the firm: Canadian cloud or private environment.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Privacy impact assessment, required by Law 25.</span></li>
-                <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Language model: US provider by default, contact details masked; option of a Canadian provider or a private deployment.</span></li>
+                <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Language model: US provider by default, contact details masked; option, to be evaluated, of a Canadian provider or a private deployment.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Scope, duration and success criteria written before we start.</span></li>
               </ul>
             </article>
@@ -209,7 +215,7 @@
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Check conflicts of interest before opening a case from a file.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Tell the prospect they are talking to an automated assistant and present the firm's privacy notice.</span></li>
                 <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Follow the rules of its professional order on advertising and client relations.</span></li>
-                <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Set the retention period for conversations and files, applied at deployment.</span></li>
+                <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"/></svg><span>Set the retention period for conversations and files; I configure it at deployment.</span></li>
               </ul>
             </article>
           </div>

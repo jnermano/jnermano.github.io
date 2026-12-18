@@ -17,7 +17,8 @@ const LANG = (document.documentElement.lang || "fr").toLowerCase().startsWith("e
 const LOCALE = LANG === "en" ? "en-CA" : "fr-CA";
 const SLUGS = {
   "/": "/en/", "/services/": "/en/services/", "/subventions/": "/en/grants/", "/realisations/": "/en/case-studies/",
-  "/a-propos/": "/en/about/", "/contact/": "/en/contact/", "/confidentialite/": "/en/privacy/"
+  "/a-propos/": "/en/about/", "/contact/": "/en/contact/", "/confidentialite/": "/en/privacy/",
+  "/partenaires/": "/en/partners/", "/solutions/": "/en/solutions/", "/solutions/assistant-preconsultation/": "/en/solutions/intake-assistant/"
 };
 const CONTACT_PATH = LANG === "en" ? "/en/contact/" : "/contact/";
 const T = {
@@ -108,9 +109,9 @@ function initNavigation() {
   if (langSwitch) {
     const pairs = Object.entries(SLUGS);
     let target;
-    if (LANG === "fr") { const hit = pairs.find(([fr]) => fr === path); target = hit ? hit[1] : "/en/"; }
-    else { const hit = pairs.find(([, en]) => en === path); target = hit ? hit[0] : "/"; }
-    langSwitch.href = target + location.hash;
+    if (LANG === "fr") { const hit = pairs.find(([fr]) => fr === path); target = hit ? hit[1] : ""; }
+    else { const hit = pairs.find(([, en]) => en === path); target = hit ? hit[0] : ""; }
+    if (target) langSwitch.href = target + location.hash;
   }
 
   if (!menuButton) return;
