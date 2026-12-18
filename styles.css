@@ -416,6 +416,12 @@ strong { font-weight: 720; }
 }
 .path-step .funding strong { color: var(--accent-strong); }
 [data-theme="dark"] .path-step .funding strong { color: var(--accent-strong); }
+.path-step .funding a { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+.path.path-3 { grid-template-columns: 1fr auto 1fr auto 1fr; }
+.path.path-3 .path-step { padding: 28px 24px; }
+.path.path-3 .path-step h3 { font-size: 20px; }
+.path.path-3 .path-arrow .icon { width: 28px; height: 28px; }
+.path-note { margin-top: 18px; text-align: center; font-size: 14px; color: var(--muted); }
 
 /* ---------- Callouts ---------- */
 .callout {
@@ -757,6 +763,8 @@ fieldset.conditional[hidden] { display: none; }
 }
 
 @media (max-width: 1120px) {
+  .path.path-3 { grid-template-columns: 1fr; }
+  .path.path-3 .path-arrow .icon { transform: rotate(90deg); }
   .header-actions .button-small { display: none; }
   .site-nav a { padding: 8px 7px; font-size: 13px; }
 }
